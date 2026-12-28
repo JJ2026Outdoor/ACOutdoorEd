@@ -1,0 +1,16 @@
+[
+{"id":"1-percentages-no-calculator","hook":"35% of £240.<br>No calculator.","q":"Work out <b>35%</b> of <b>£240</b>.","trap":["240 ÷ 35"],"why":"Dividing by 10 finds 10%. Dividing by 35 does not find 35%.",
+"steps":[["10% = 240 ÷ 10 = £24","Find 10% first"],["30% = 3 × 24 = £72","Three lots of 10%"],["5% = 24 ÷ 2 = £12","Half of 10%"]],"answer":"72 + 12 = £84","tip":"Build any percentage from 10%, 5% and 1%."},
+{"id":"2-compound-interest","hook":"3% for 4 years<br>is not 12%.","q":"<b>£2000</b> is invested at <b>3%</b> compound interest per year.<br>Find its value after <b>4 years</b>, to the nearest penny.","trap":["3% × 4 = 12%","2000 × 1.12 = £2240"],"why":"That is simple interest. Compound interest also earns interest on the interest.",
+"steps":[["100% + 3% = 103%","Add the interest on"],["103% = 1.03","Write it as a multiplier"],["2000 × 1.03⁴","The power is the number of years"]],"answer":"£2251.02","tip":"Start amount × multiplier to the power of years."},
+{"id":"3-equations-both-sides","hook":"x on both sides?<br>Do this first.","q":"Solve<br><b class=big>5x − 7 = 2x + 11</b>","trap":["5x + 2x = 11 − 7"],"why":"Terms were moved across without using the inverse operation.",
+"steps":[["3x − 7 = 11","Subtract 2x from both sides"],["3x = 18","Add 7 to both sides"],["x = 6","Divide both sides by 3"]],"answer":"x = 6","tip":"Check both sides:<br>5 × 6 − 7 = 23<br>2 × 6 + 11 = 23"},
+{"id":"4-best-value","hook":"Cheaper box,<br>or better value?","q":"Which box is better value?<br><b>400 g for £2.60</b><br><b>650 g for £4.03</b>","trap":["£2.60 < £4.03","so the 400 g box"],"why":"You can’t compare prices until the amounts are the same.",
+"steps":[["260p ÷ 4 = 65p","400 g box: cost of 100 g"],["403p ÷ 6.5 = 62p","650 g box: cost of 100 g"],["62p < 65p","Now compare like with like"]],"answer":"The 650 g box","tip":"Show both unit prices, then write your conclusion."},
+{"id":"5-pythagoras-shortcut","hook":"How much walking does<br>the shortcut save?","q":"You walk <b>6 km</b> east, then <b>8 km</b> north. How much <b>shorter</b> is the direct route?","fig":true,"trap":["6² + 8² = 100","100 km"],"why":"100 is the distance squared. You still need the square root.",
+"steps":[["6² + 8² = 36 + 64 = 100","Square and add"],["√100 = 10 km","The direct route"],["6 + 8 = 14 km","The route you walked"]],"answer":"14 − 10 = 4 km","tip":"Read the question again. It asked for the difference."},
+{"id":"6-nth-term","hook":"The nth term<br>isn’t n + 4.","q":"Find the nth term of<br><b class=big>7, 11, 15, 19, …</b>","trap":["It goes up by 4","so n + 4"],"why":"Test it: when n = 1, n + 4 gives 5. The first term is 7.",
+"steps":[["+4 each time → 4n","The difference goes in front of n"],["4n: 4, 8, 12, 16","Write out the 4 times table"],["4 + 3 = 7","Add 3 to reach the sequence"]],"answer":"4n + 3","tip":"Check with n = 4: 4 × 4 + 3 = 19."},
+{"id":"7-reverse-percentages","hook":"Adding 15% back<br>gives the wrong price.","q":"A coat costs <b>£68</b> in a sale, after <b>15% off</b>.<br>What was the <b>original price</b>?","trap":["15% of 68 = £10.20","68 + 10.20 = £78.20"],"why":"The 15% was taken off the original price, not off £68.",
+"steps":[["100% − 15% = 85%","£68 is 85% of the original"],["85% = 0.85","Write it as a multiplier"],["68 ÷ 0.85","Divide to go backwards"]],"answer":"£80","tip":"Check it: 80 × 0.85 = 68."}
+]

@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en-GB"><meta charset="utf-8"><title>Reel</title><style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;color:#17264d;font-family:Inter,sans-serif;background-color:#f7f9f5;background-image:linear-gradient(#cfdde6 2px,transparent 2px),linear-gradient(90deg,#cfdde6 2px,transparent 2px);background-size:60px 60px}
+.a{position:absolute;left:90px;width:840px}
+#hook{top:560px;font-size:98px;line-height:1.1;font-weight:800;letter-spacing:-3px;width:900px;text-wrap:balance}
+#sub{top:900px;font-size:42px;font-weight:500}
+#card{top:240px;background:#fff;border:4px solid #17264d;padding:44px;font-size:50px;line-height:1.35}
+#card b{font-weight:800}#card .big{font-size:72px;white-space:nowrap}
+.lab{font-size:36px;font-weight:700;margin-bottom:18px}
+#fig{display:block;margin:20px auto 0}
+.zone{font-size:46px}
+#pause .lab{font-size:64px;margin-bottom:34px}#bar{height:28px;border:4px solid #17264d;background:#fff}#fill{height:100%;background:#17264d}
+#trap .lab{color:#c22a2a;font-size:46px}
+#trap .w{position:relative;display:table;font-size:66px;font-weight:700;margin:20px 0;white-space:nowrap}
+.strike{position:absolute;left:-10px;top:52%;height:7px;background:#c22a2a;transform:rotate(-2deg);transform-origin:left}
+#why{margin-top:36px;line-height:1.35;font-weight:500}
+.step{margin-bottom:34px}.step:last-child{margin-bottom:0}.step p{font-size:40px;font-weight:500;margin-bottom:6px;color:#3d4b70}.step div{font-size:64px;font-weight:800;white-space:nowrap;letter-spacing:-1px}
+#ans span{display:inline-block;font-size:84px;font-weight:800;padding:12px 28px;background:linear-gradient(#ffe14d,#ffe14d) no-repeat 0 0;white-space:nowrap;letter-spacing:-2px}
+#tip{font-size:46px;line-height:1.35;font-weight:600;margin-top:44px}#save{margin-top:32px;font-size:40px;font-weight:500}
+</style><body><div class=a id=hook></div><div class=a id=sub>Try it before I show you.</div>
+<div class=a id=card></div><div class="a zone" id=pause><div class=lab>Pause and try it</div><div id=bar><div id=fill></div></div></div>
+<div class="a zone" id=trap></div><div class="a zone" id=steps></div><div class="a zone" id=ans></div>
+<script>
+const $=i=>document.getElementById(i),c=x=>Math.max(0,Math.min(1,x)),e=x=>1-(1-c(x))**3;let r,y;
+const T={q:2.8,trap:9.5,steps:15,ans:26,end:32};
+function load(x){r=x;$('hook').innerHTML=r.hook;
+$('card').innerHTML='<div class=lab>Exam-style question</div>'+r.q+(r.fig?'<svg id=fig width=430 height=350 viewBox="0 0 430 350" fill=none stroke="#17264d" stroke-width=6><path d="M90 290H300V20"/><path d="M90 290L300 20" stroke="#c22a2a" stroke-dasharray="16 12"/><path d="M270 290V260H300" stroke-width=4 /><g fill="#17264d" stroke=none font-size=36 font-weight=700><text x=160 y=338>6 km</text><text x=318 y=170>8 km</text><text x=150 y=140 fill="#c22a2a">?</text></g></svg>':'');
+$('trap').innerHTML='<div class=lab>The common mistake</div>'+r.trap.map((t,i,a)=>`<div class=w>${t}${i==a.length-1?'<i class=strike></i>':''}</div>`).join('')+`<div id=why>${r.why}</div>`;
+$('steps').innerHTML=r.steps.map(s=>`<div class=step><p>${s[1]}</p><div>${s[0]}</div></div>`).join('');
+$('ans').innerHTML=`<div class=lab style="font-size:46px">Answer</div><span>${r.answer}</span><div id=tip>${r.tip}</div><div id=save>Save this for your next revision session.</div>`;
+$('sub').style.top=560+$('hook').offsetHeight+50+'px';y=240+$('card').offsetHeight+64;for(const i of['pause','trap','steps','ans'])$(i).style.top=y+'px'}
+function show(id,t,a,b){const o=Math.min(e((t-a)/.35),1-c((t-b+.2)/.2));$(id).style.opacity=o;$(id).style.visibility=o>0?'visible':'hidden'}
+function draw(t){
+// hook is fully visible on frame 0 so it works as the cover
+const h=1-c((t-T.q+.25)/.25);for(const i of['hook','sub']){$(i).style.opacity=h;$(i).style.visibility=h?'visible':'hidden'}
+show('card',t,T.q,99);show('pause',t,T.q+.6,T.trap);$('fill').style.width=100*(1-c((t-T.q-1.5)/(T.trap-T.q-1.9)))+'%';
+show('trap',t,T.trap,T.steps);document.querySelectorAll('.strike').forEach((s,i)=>s.style.width=`calc(${e((t-T.trap-1.1-i*.3)/.4)} * (100% + 20px))`);$('why').style.opacity=e((t-T.trap-1.8)/.4);
+show('steps',t,T.steps,T.ans);document.querySelectorAll('.step').forEach((s,i)=>s.style.opacity=e((t-T.steps-.2-i*3.2)/.35));
+show('ans',t,T.ans,99);document.querySelector('#ans span').style.backgroundSize=100*e((t-T.ans-.3)/.6)+'% 100%';$('tip').style.opacity=e((t-T.ans-1.4)/.4);$('save').style.opacity=e((t-T.ans-3)/.4)}
+</script></body></html>
