@@ -12,17 +12,17 @@
       "files": [
         {
           "name": "BeingOrganisedDigital",
-          "filename": "resources/btec/A1BeingOrganisedDigital.html",
+          "filename": "A1BeingOrganisedDigital.html",
           "type": "HTML"
         },
         {
           "name": "BeingOrganisedSlides",
-          "filename": "resources/btec/A1BeingOrganisedSlides.pptx",
+          "filename": "A1BeingOrganisedSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "BeingOrganisedWorkbook",
-          "filename": "resources/btec/A1BeingOrganisedWorkbook.docx",
+          "filename": "A1BeingOrganisedWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -39,17 +39,17 @@
       "files": [
         {
           "name": "ProgressionPlanDigital",
-          "filename": "resources/btec/A2ProgressionPlanDigital.html",
+          "filename": "A2ProgressionPlanDigital.html",
           "type": "HTML"
         },
         {
           "name": "ProgressionPlanSlides",
-          "filename": "resources/btec/A2ProgressionPlanSlides.pptx",
+          "filename": "A2ProgressionPlanSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "ProgressionPlanWorkbook",
-          "filename": "resources/btec/A2ProgressionPlanWorkbook.docx",
+          "filename": "A2ProgressionPlanWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -66,22 +66,22 @@
       "files": [
         {
           "name": "FindingOutDigital",
-          "filename": "resources/btec/PS5FindingOutDigital.html",
+          "filename": "PS5FindingOutDigital.html",
           "type": "HTML"
         },
         {
           "name": "FindingOutSlides",
-          "filename": "resources/btec/PS5FindingOutSlides.pptx",
+          "filename": "PS5FindingOutSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "FindingOutWorkbook",
-          "filename": "resources/btec/PS5FindingOutWorkbook.docx",
+          "filename": "PS5FindingOutWorkbook.docx",
           "type": "DOCX"
         },
         {
           "name": "TaskASourcePack",
-          "filename": "resources/btec/PS5TaskASourcePack.docx",
+          "filename": "PS5TaskASourcePack.docx",
           "type": "DOCX"
         }
       ]
@@ -98,17 +98,17 @@
       "files": [
         {
           "name": "TakingPartFitnessTestingDigital",
-          "filename": "resources/btec/PS6TakingPartFitnessTestingDigital.html",
+          "filename": "PS6TakingPartFitnessTestingDigital.html",
           "type": "HTML"
         },
         {
           "name": "TakingPartFitnessTestingSlides",
-          "filename": "resources/btec/PS6TakingPartFitnessTestingSlides.pptx",
+          "filename": "PS6TakingPartFitnessTestingSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "TakingPartFitnessTestingWorkbook",
-          "filename": "resources/btec/PS6TakingPartFitnessTestingWorkbook.docx",
+          "filename": "PS6TakingPartFitnessTestingWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -125,27 +125,27 @@
       "files": [
         {
           "name": "MapSkillsReferenceSheet",
-          "filename": "resources/btec/PS9MapSkillsReferenceSheet.docx",
+          "filename": "PS9MapSkillsReferenceSheet.docx",
           "type": "DOCX"
         },
         {
           "name": "NavigationDigital",
-          "filename": "resources/btec/PS9NavigationDigital.html",
+          "filename": "PS9NavigationDigital.html",
           "type": "HTML"
         },
         {
           "name": "NavigationPodcast",
-          "filename": "resources/btec/PS9NavigationPodcast.mp3",
+          "filename": "PS9NavigationPodcast.mp3",
           "type": "MP3"
         },
         {
           "name": "NavigationSlides",
-          "filename": "resources/btec/PS9NavigationSlides.pptx",
+          "filename": "PS9NavigationSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "RouteCardTemplate",
-          "filename": "resources/btec/PS9RouteCardTemplate.docx",
+          "filename": "PS9RouteCardTemplate.docx",
           "type": "DOCX"
         }
       ]
@@ -162,17 +162,17 @@
       "files": [
         {
           "name": "ContributingDigital",
-          "filename": "resources/btec/PS11ContributingDigital.html",
+          "filename": "PS11ContributingDigital.html",
           "type": "HTML"
         },
         {
           "name": "ContributingSlides",
-          "filename": "resources/btec/PS11ContributingSlides.pptx",
+          "filename": "PS11ContributingSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "ContributingWorkbook",
-          "filename": "resources/btec/PS11ContributingWorkbook.docx",
+          "filename": "PS11ContributingWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -189,17 +189,17 @@
       "files": [
         {
           "name": "SportAdventurousDigital",
-          "filename": "resources/btec/PS12SportAdventurousDigital.html",
+          "filename": "PS12SportAdventurousDigital.html",
           "type": "HTML"
         },
         {
           "name": "SportAdventurousSlides",
-          "filename": "resources/btec/PS12SportAdventurousSlides.pptx",
+          "filename": "PS12SportAdventurousSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "SportAdventurousWorkbook",
-          "filename": "resources/btec/PS12SportAdventurousWorkbook.docx",
+          "filename": "PS12SportAdventurousWorkbook.docx",
           "type": "DOCX"
         }
       ]

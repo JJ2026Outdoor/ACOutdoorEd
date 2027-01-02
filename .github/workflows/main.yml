@@ -62,7 +62,7 @@ jobs:
               root = Path(".")
               discovered = {uid: [] for uid in unit_meta}
 
-              for f in sorted(Path("resources").rglob("*")):
+              for f in sorted(root.iterdir()):
                   if not f.is_file():
                       continue
                   if f.name.startswith(".") or f.name in ignore_files:
@@ -71,7 +71,7 @@ jobs:
                       if f.name.upper().startswith(uid.upper()):
                           discovered[uid].append({
                               "name":     friendly_name(f.name, uid),
-                              "filename": f.as_posix(),
+                              "filename": f.name,
                               "type":     file_type(f.name),
                           })
                           break
@@ -149,7 +149,7 @@ jobs:
               root = Path(".")
               discovered = {uid: [] for uid in unit_meta}
 
-              for f in sorted(Path("resources").rglob("*")):
+              for f in sorted(root.iterdir()):
                   if not f.is_file():
                       continue
                   if f.name.startswith(".") or f.name in ignore_files:
@@ -158,7 +158,7 @@ jobs:
                       if uid.upper() in f.name.upper():
                           discovered[uid].append({
                               "name":     friendly_name_pse(f.name, uid),
-                              "filename": f.as_posix(),
+                              "filename": f.name,
                               "type":     file_type(f.name),
                           })
                           break
@@ -198,7 +198,7 @@ jobs:
           # LEVEL 2 — files.json
           # mandatory=True  → always shown even with no files
           # mandatory=False → only shown when at least one file is uploaded
-          # To add a resource: upload a file into resources/<section>/, prefixed with the unit code,
+          # To add a resource: upload a file prefixed with the unit code,
           # e.g. HB92CY002_Workbook.docx — no other changes needed.
           # ══════════════════════════════════════════════════════════════════════
           UNIT_META_L2 = {
@@ -396,7 +396,7 @@ jobs:
           root = Path(".")
           discovered_btec = {uid: [] for uid in BTEC_UNITS}
 
-          for f in sorted(Path("resources").rglob("*")):
+          for f in sorted(root.iterdir()):
               if not f.is_file():
                   continue
               if f.name.startswith(".") or f.name in IGNORE:
@@ -411,7 +411,7 @@ jobs:
                           label = EXT_NAMES.get(f.suffix.lower(), stem.replace("_", " "))
                       discovered_btec[uid].append({
                           "name":     label,
-                          "filename": f.as_posix(),
+                          "filename": f.name,
                           "type":     ftype,
                       })
                       break
