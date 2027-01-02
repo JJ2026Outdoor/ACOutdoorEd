@@ -468,6 +468,9 @@ body {
   .main { padding: 32px 16px 60px; }
   .qual-grid { grid-template-columns: 1fr; }
 }
+.jump-links { text-align: center; margin-bottom: 24px; font-size: 14px; }
+.jump-links a { color: var(--green); font-weight: 600; text-decoration: none; }
+.section-label[id] { scroll-margin-top: 80px; }
 </style>
 </head>
 <body>
@@ -494,6 +497,8 @@ body {
 </section>
 
 <main class="main">
+  <p class="jump-links"><a href="#outdoor">Outdoor Resources</a> · <a href="#general">General Resources</a> · <a href="#trips">School Trips</a> · <a href="#pgce">PGCE</a></p>
+
   <!-- ══ WEEKLY PLANNER ══ -->
   <p class="section-label">Department Planner</p>
 
@@ -536,8 +541,7 @@ body {
     </div>
   </div>
 
-  <!-- ══ RESOURCE CARDS ══ -->
-  <p class="section-label">Qualifications &amp; Resources</p>
+  <p class="section-label" id="outdoor">Outdoor Resources</p>
 
   <div class="qual-grid">
 
@@ -586,6 +590,32 @@ body {
       </div>
     </a>
 
+    <!-- LOCATIONS CARD -->
+    <a class="qual-card locations" href="locations.html">
+      <div class="qual-card-header">
+        <span class="qual-icon">📍</span>
+        <h2>Activity Locations</h2>
+        <p class="qual-sub">Site info, maps &amp; documents</p>
+      </div>
+      <div class="qual-card-body">
+        <p>Interactive maps for all outdoor activity locations — parking, travel times from Kerry organised by activity type.</p>
+        <div class="qual-tags">
+          <span class="qual-tag">Interactive Map</span>
+          <span class="qual-tag">8 Activities</span>
+        </div>
+        <div class="qual-cta">
+          <span>Open Locations</span>
+          <span class="qual-cta-arrow">→</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+
+  <p class="section-label" id="general">General Resources</p>
+
+  <div class="qual-grid">
+
     <!-- PSE CARD -->
     <a class="qual-card pse" href="pse.html">
       <div class="qual-card-header">
@@ -629,23 +659,58 @@ body {
       </div>
     </a>
 
-    <!-- LOCATIONS CARD -->
-    <a class="qual-card locations" href="locations.html">
+    <a class="qual-card locations" href="https://jj2026outdoor.github.io/GCSERevision/">
       <div class="qual-card-header">
-        <span class="qual-icon">📍</span>
-        <h2>Activity Locations</h2>
-        <p class="qual-sub">Site info, maps &amp; documents</p>
+        <span class="qual-icon">📚</span>
+        <h2>GCSE Revision</h2>
+        <p class="qual-sub">English · Maths · Science</p>
       </div>
       <div class="qual-card-body">
-        <p>Interactive maps for all outdoor activity locations — parking, travel times from Kerry, risk assessments and itineraries organised by activity type.</p>
-        <div class="qual-tags">
-          <span class="qual-tag">Interactive Map</span>
-          <span class="qual-tag">Risk Assessments</span>
-          <span class="qual-tag">Itineraries</span>
-          <span class="qual-tag">8 Activities</span>
-        </div>
+        <p>Revision site.</p>
         <div class="qual-cta">
-          <span>Open Locations</span>
+          <span>Open Revision</span>
+          <span class="qual-cta-arrow">→</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+
+  <p class="section-label" id="trips">School Trips</p>
+
+  <div class="qual-grid">
+
+    <a class="qual-card btec" href="trips.html">
+      <div class="qual-card-header">
+        <span class="qual-icon">🏔️</span>
+        <h2>School Trips</h2>
+        <p class="qual-sub">Peru 2027</p>
+      </div>
+      <div class="qual-card-body">
+        <p>Salkantay trek and training.</p>
+        <div class="qual-cta">
+          <span>Open Trips</span>
+          <span class="qual-cta-arrow">→</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+
+  <p class="section-label" id="pgce">PGCE</p>
+
+  <div class="qual-grid">
+
+    <a class="qual-card pse" href="https://jj2026outdoor.github.io/PGCE262728/#deadlines">
+      <div class="qual-card-header">
+        <span class="qual-icon">🎓</span>
+        <h2>PGCE PCET</h2>
+        <p class="qual-sub">Deadlines &amp; reading</p>
+      </div>
+      <div class="qual-card-body">
+        <p>Course hub.</p>
+        <div class="qual-cta">
+          <span>Open PGCE Hub</span>
           <span class="qual-cta-arrow">→</span>
         </div>
       </div>
@@ -655,13 +720,13 @@ body {
 
   <div class="info-strip">
     <span class="info-strip-icon">🔒</span>
-    <p><strong>Private repository.</strong> These resources are for staff and authorised users only. Share individual workbook files with students rather than linking directly to this repository. Downloaded HTML workbooks are fully self-contained and work offline.</p>
+    <p><strong>Public site.</strong> Anyone with the link can see these pages, so keep pupil details off them. Share individual workbook files with students rather than linking directly to this repository. Downloaded HTML workbooks are fully self-contained and work offline.</p>
   </div>
 
 </main>
 
 <footer class="site-footer">
-  Outdoor Education Resources &mdash; Private Repository &middot; <a class="footer-link" href="https://jj2026outdoor.github.io/GCSERevision/">GCSE Revision</a>
+  Outdoor Education Resources &middot; <a class="footer-link" href="https://jj2026outdoor.github.io/GCSERevision/">GCSE Revision</a>
 </footer>
 
 <script>

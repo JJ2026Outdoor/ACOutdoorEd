@@ -13,12 +13,12 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "CareerExploration_HC12CY014_Digital.html",
+          "filename": "resources/wre/CareerExploration_HC12CY014_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Teaching Slides",
-          "filename": "CareerExploration_HC12CY014_Teaching_Slides.pptx",
+          "filename": "resources/wre/CareerExploration_HC12CY014_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -36,12 +36,12 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "DevelopingPersonalConfidenceandSelfAwareness_HB12CY060_Digital.html",
+          "filename": "resources/wre/DevelopingPersonalConfidenceandSelfAwareness_HB12CY060_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Teaching Slides",
-          "filename": "DevelopingPersonalConfidenceandSelfAwareness_HB12CY060_Teaching_Slides.pptx",
+          "filename": "resources/wre/DevelopingPersonalConfidenceandSelfAwareness_HB12CY060_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -59,12 +59,12 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "CreatingaTailoredCurriculumVitae_HC61CY015_Digital.html",
+          "filename": "resources/wre/CreatingaTailoredCurriculumVitae_HC61CY015_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Teaching Slides",
-          "filename": "CreatingaTailoredCurriculumVitae_HC61CY015_Teaching_Slides.pptx",
+          "filename": "resources/wre/CreatingaTailoredCurriculumVitae_HC61CY015_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -82,12 +82,12 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "ApplyingforaJob_HC62CY008_Digital.html",
+          "filename": "resources/wre/ApplyingforaJob_HC62CY008_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Teaching Slides",
-          "filename": "ApplyingforaJob_HC62CY008_Teaching_Slides.pptx",
+          "filename": "resources/wre/ApplyingforaJob_HC62CY008_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -105,12 +105,12 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "InterviewSkills_HC61CY012_Digital.html",
+          "filename": "resources/wre/InterviewSkills_HC61CY012_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Teaching Slides",
-          "filename": "InterviewSkills_HC61CY012_Teaching_Slides.pptx",
+          "filename": "resources/wre/InterviewSkills_HC61CY012_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -128,12 +128,12 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "WorkExperience_HC42CY004_Digital.html",
+          "filename": "resources/wre/WorkExperience_HC42CY004_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Teaching Slides",
-          "filename": "WorkExperience_HC42CY004_Teaching_Slides.pptx",
+          "filename": "resources/wre/WorkExperience_HC42CY004_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -151,12 +151,12 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "BuildingaPersonalCareerPortfolio_HC12CY015_Digital.html",
+          "filename": "resources/wre/BuildingaPersonalCareerPortfolio_HC12CY015_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Teaching Slides",
-          "filename": "BuildingaPersonalCareerPortfolio_HC12CY015_Teaching_Slides.pptx",
+          "filename": "resources/wre/BuildingaPersonalCareerPortfolio_HC12CY015_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]

@@ -13,22 +13,22 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "AngerManagement_HB31CY011_Digital.html",
+          "filename": "resources/pse/AngerManagement_HB31CY011_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Handout: Match The Emotion",
-          "filename": "AngerManagement_HB31CY011_Handout_MatchTheEmotion.docx",
+          "filename": "resources/pse/AngerManagement_HB31CY011_Handout_MatchTheEmotion.docx",
           "type": "DOCX"
         },
         {
           "name": "Printable",
-          "filename": "AngerManagement_HB31CY011_Printable.docx",
+          "filename": "resources/pse/AngerManagement_HB31CY011_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "AngerManagement_HB31CY011_Teaching_Slides.pptx",
+          "filename": "resources/pse/AngerManagement_HB31CY011_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -46,17 +46,17 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "UnderstandingStress_HB32CY014_Digital.html",
+          "filename": "resources/pse/UnderstandingStress_HB32CY014_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Printable",
-          "filename": "UnderstandingStress_HB32CY014_Printable.docx",
+          "filename": "resources/pse/UnderstandingStress_HB32CY014_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "UnderstandingStress_HB32CY014_Teaching_Slides.pptx",
+          "filename": "resources/pse/UnderstandingStress_HB32CY014_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -74,22 +74,22 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "AssertivenessSkills_HB61CY011_Digital.html",
+          "filename": "resources/pse/AssertivenessSkills_HB61CY011_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Handout: Rewrite Assertively",
-          "filename": "AssertivenessSkills_HB61CY011_Handout_RewriteAssertively.docx",
+          "filename": "resources/pse/AssertivenessSkills_HB61CY011_Handout_RewriteAssertively.docx",
           "type": "DOCX"
         },
         {
           "name": "Printable",
-          "filename": "AssertivenessSkills_HB61CY011_Printable.docx",
+          "filename": "resources/pse/AssertivenessSkills_HB61CY011_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "AssertivenessSkills_HB61CY011_Teaching_Slides.pptx",
+          "filename": "resources/pse/AssertivenessSkills_HB61CY011_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -107,17 +107,17 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "EmotionalIntelligence_HB12CY079_Digital.html",
+          "filename": "resources/pse/EmotionalIntelligence_HB12CY079_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Printable",
-          "filename": "EmotionalIntelligence_HB12CY079_Printable.docx",
+          "filename": "resources/pse/EmotionalIntelligence_HB12CY079_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "EmotionalIntelligence_HB12CY079_Teaching_Slides.pptx",
+          "filename": "resources/pse/EmotionalIntelligence_HB12CY079_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -135,17 +135,17 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "DecisionMaking_AF21CY003_Digital.html",
+          "filename": "resources/pse/DecisionMaking_AF21CY003_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Printable",
-          "filename": "DecisionMaking_AF21CY003_Printable.docx",
+          "filename": "resources/pse/DecisionMaking_AF21CY003_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "DecisionMaking_AF21CY003_Teaching_Slides.pptx",
+          "filename": "resources/pse/DecisionMaking_AF21CY003_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -163,17 +163,17 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "PersonalMoneyManagement_HE12CY001_Digital.html",
+          "filename": "resources/pse/PersonalMoneyManagement_HE12CY001_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Printable",
-          "filename": "PersonalMoneyManagement_HE12CY001_Printable.docx",
+          "filename": "resources/pse/PersonalMoneyManagement_HE12CY001_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "PersonalMoneyManagement_HE12CY001_Teaching_Slides.pptx",
+          "filename": "resources/pse/PersonalMoneyManagement_HE12CY001_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -191,17 +191,17 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "ProblemSolvingSkills_AF72CY003_Digital.html",
+          "filename": "resources/pse/ProblemSolvingSkills_AF72CY003_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Printable",
-          "filename": "ProblemSolvingSkills_AF72CY003_Printable.docx",
+          "filename": "resources/pse/ProblemSolvingSkills_AF72CY003_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "ProblemSolvingSkills_AF72CY003_Teaching_Slides.pptx",
+          "filename": "resources/pse/ProblemSolvingSkills_AF72CY003_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -219,17 +219,17 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "NegotiationSkills_HB71CY018_Digital.html",
+          "filename": "resources/pse/NegotiationSkills_HB71CY018_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Printable",
-          "filename": "NegotiationSkills_HB71CY018_Printable.docx",
+          "filename": "resources/pse/NegotiationSkills_HB71CY018_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "NegotiationSkills_HB71CY018_Teaching_Slides.pptx",
+          "filename": "resources/pse/NegotiationSkills_HB71CY018_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -247,17 +247,17 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "AntiBullyingAwareness_HB12CY057_Digital.html",
+          "filename": "resources/pse/AntiBullyingAwareness_HB12CY057_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Printable",
-          "filename": "AntiBullyingAwareness_HB12CY057_Printable.docx",
+          "filename": "resources/pse/AntiBullyingAwareness_HB12CY057_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "AntiBullyingAwareness_HB12CY057_Teaching_Slides.pptx",
+          "filename": "resources/pse/AntiBullyingAwareness_HB12CY057_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -275,17 +275,17 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "HealthyLifestyles_PA91CY015_Digital.html",
+          "filename": "resources/pse/HealthyLifestyles_PA91CY015_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Printable",
-          "filename": "HealthyLifestyles_PA91CY015_Printable.docx",
+          "filename": "resources/pse/HealthyLifestyles_PA91CY015_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "HealthyLifestyles_PA91CY015_Teaching_Slides.pptx",
+          "filename": "resources/pse/HealthyLifestyles_PA91CY015_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -303,17 +303,17 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "FireSafety_QJ21CY002_Digital.html",
+          "filename": "resources/pse/FireSafety_QJ21CY002_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Printable",
-          "filename": "FireSafety_QJ21CY002_Printable.docx",
+          "filename": "resources/pse/FireSafety_QJ21CY002_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "FireSafety_QJ21CY002_Teaching_Slides.pptx",
+          "filename": "resources/pse/FireSafety_QJ21CY002_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -331,17 +331,17 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "StayingSafeOnline_HD22CY028_Digital.html",
+          "filename": "resources/pse/StayingSafeOnline_HD22CY028_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Printable",
-          "filename": "StayingSafeOnline_HD22CY028_Printable.docx",
+          "filename": "resources/pse/StayingSafeOnline_HD22CY028_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "StayingSafeOnline_HD22CY028_Teaching_Slides.pptx",
+          "filename": "resources/pse/StayingSafeOnline_HD22CY028_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -359,17 +359,17 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "SocialLegalPersonalSafety_HB11CY075_Digital.html",
+          "filename": "resources/pse/SocialLegalPersonalSafety_HB11CY075_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Printable",
-          "filename": "SocialLegalPersonalSafety_HB11CY075_Printable.docx",
+          "filename": "resources/pse/SocialLegalPersonalSafety_HB11CY075_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "SocialLegalPersonalSafety_HB11CY075_Teaching_Slides.pptx",
+          "filename": "resources/pse/SocialLegalPersonalSafety_HB11CY075_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]
@@ -387,17 +387,17 @@
       "files": [
         {
           "name": "Digital Workbook",
-          "filename": "CrimePreventionKeepingSafe_QH52CY004_Digital.html",
+          "filename": "resources/pse/CrimePreventionKeepingSafe_QH52CY004_Digital.html",
           "type": "HTML"
         },
         {
           "name": "Printable",
-          "filename": "CrimePreventionKeepingSafe_QH52CY004_Printable.docx",
+          "filename": "resources/pse/CrimePreventionKeepingSafe_QH52CY004_Printable.docx",
           "type": "DOCX"
         },
         {
           "name": "Teaching Slides",
-          "filename": "CrimePreventionKeepingSafe_QH52CY004_Teaching_Slides.pptx",
+          "filename": "resources/pse/CrimePreventionKeepingSafe_QH52CY004_Teaching_Slides.pptx",
           "type": "PPTX"
         }
       ]

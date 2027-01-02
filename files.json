@@ -8,32 +8,32 @@
       "files": [
         {
           "name": "PersonalSafetyAccessible",
-          "filename": "HB92CY002PersonalSafetyAccessible.docx",
+          "filename": "resources/agored-l2/HB92CY002PersonalSafetyAccessible.docx",
           "type": "DOCX"
         },
         {
           "name": "PersonalSafetyAnswerKey",
-          "filename": "HB92CY002PersonalSafetyAnswerKey.docx",
+          "filename": "resources/agored-l2/HB92CY002PersonalSafetyAnswerKey.docx",
           "type": "DOCX"
         },
         {
           "name": "PersonalSafetyDigital",
-          "filename": "HB92CY002PersonalSafetyDigital.html",
+          "filename": "resources/agored-l2/HB92CY002PersonalSafetyDigital.html",
           "type": "HTML"
         },
         {
           "name": "PersonalSafetyDigital Teaching Slides",
-          "filename": "HB92CY002PersonalSafetyDigital_Teaching_Slides.pptx",
+          "filename": "resources/agored-l2/HB92CY002PersonalSafetyDigital_Teaching_Slides.pptx",
           "type": "PPTX"
         },
         {
           "name": "PersonalSafetySlides",
-          "filename": "HB92CY002PersonalSafetySlides.pptx",
+          "filename": "resources/agored-l2/HB92CY002PersonalSafetySlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "PersonalSafetyWorkbook",
-          "filename": "HB92CY002PersonalSafetyWorkbook.docx",
+          "filename": "resources/agored-l2/HB92CY002PersonalSafetyWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -46,27 +46,27 @@
       "files": [
         {
           "name": "SustainableResourcesAccessible",
-          "filename": "HB92CY003SustainableResourcesAccessible.docx",
+          "filename": "resources/agored-l2/HB92CY003SustainableResourcesAccessible.docx",
           "type": "DOCX"
         },
         {
           "name": "SustainableResourcesAnswerKey",
-          "filename": "HB92CY003SustainableResourcesAnswerKey.docx",
+          "filename": "resources/agored-l2/HB92CY003SustainableResourcesAnswerKey.docx",
           "type": "DOCX"
         },
         {
           "name": "SustainableResourcesDigital",
-          "filename": "HB92CY003SustainableResourcesDigital.html",
+          "filename": "resources/agored-l2/HB92CY003SustainableResourcesDigital.html",
           "type": "HTML"
         },
         {
           "name": "SustainableResourcesSlides",
-          "filename": "HB92CY003SustainableResourcesSlides.pptx",
+          "filename": "resources/agored-l2/HB92CY003SustainableResourcesSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "SustainableResourcesWorkbook",
-          "filename": "HB92CY003SustainableResourcesWorkbook.docx",
+          "filename": "resources/agored-l2/HB92CY003SustainableResourcesWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -79,17 +79,17 @@
       "files": [
         {
           "name": "PhysicalGeographyDigital",
-          "filename": "RF42CY026PhysicalGeographyDigital.html",
+          "filename": "resources/agored-l2/RF42CY026PhysicalGeographyDigital.html",
           "type": "HTML"
         },
         {
           "name": "PhysicalGeographySlides",
-          "filename": "RF42CY026PhysicalGeographySlides.pptx",
+          "filename": "resources/agored-l2/RF42CY026PhysicalGeographySlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "PhysicalGeographyWorkbook",
-          "filename": "RF42CY026PhysicalGeographyWorkbook.docx",
+          "filename": "resources/agored-l2/RF42CY026PhysicalGeographyWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -102,22 +102,22 @@
       "files": [
         {
           "name": "TeamWorkingAccessible",
-          "filename": "AF42CY008TeamWorkingAccessible.docx",
+          "filename": "resources/agored-l2/AF42CY008TeamWorkingAccessible.docx",
           "type": "DOCX"
         },
         {
           "name": "TeamWorkingDigital",
-          "filename": "AF42CY008TeamWorkingDigital.html",
+          "filename": "resources/agored-l2/AF42CY008TeamWorkingDigital.html",
           "type": "HTML"
         },
         {
           "name": "TeamWorkingSlides",
-          "filename": "AF42CY008TeamWorkingSlides.pptx",
+          "filename": "resources/agored-l2/AF42CY008TeamWorkingSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "TeamWorkingWorkbook",
-          "filename": "AF42CY008TeamWorkingWorkbook.docx",
+          "filename": "resources/agored-l2/AF42CY008TeamWorkingWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -130,27 +130,27 @@
       "files": [
         {
           "name": "ExpeditionAccessible",
-          "filename": "MH12CY006ExpeditionAccessible.docx",
+          "filename": "resources/agored-l2/MH12CY006ExpeditionAccessible.docx",
           "type": "DOCX"
         },
         {
           "name": "ExpeditionAnswerKey",
-          "filename": "MH12CY006ExpeditionAnswerKey.docx",
+          "filename": "resources/agored-l2/MH12CY006ExpeditionAnswerKey.docx",
           "type": "DOCX"
         },
         {
           "name": "ExpeditionDigital",
-          "filename": "MH12CY006ExpeditionDigital.html",
+          "filename": "resources/agored-l2/MH12CY006ExpeditionDigital.html",
           "type": "HTML"
         },
         {
           "name": "ExpeditionSlides",
-          "filename": "MH12CY006ExpeditionSlides.pptx",
+          "filename": "resources/agored-l2/MH12CY006ExpeditionSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "ExpeditionWorkbook",
-          "filename": "MH12CY006ExpeditionWorkbook.docx",
+          "filename": "resources/agored-l2/MH12CY006ExpeditionWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -163,27 +163,27 @@
       "files": [
         {
           "name": "ExpeditionAccessible",
-          "filename": "MH12CY007ExpeditionAccessible.docx",
+          "filename": "resources/agored-l2/MH12CY007ExpeditionAccessible.docx",
           "type": "DOCX"
         },
         {
           "name": "ExpeditionAnswerKey",
-          "filename": "MH12CY007ExpeditionAnswerKey.docx",
+          "filename": "resources/agored-l2/MH12CY007ExpeditionAnswerKey.docx",
           "type": "DOCX"
         },
         {
           "name": "ExpeditionDigital",
-          "filename": "MH12CY007ExpeditionDigital.html",
+          "filename": "resources/agored-l2/MH12CY007ExpeditionDigital.html",
           "type": "HTML"
         },
         {
           "name": "ExpeditionSlides",
-          "filename": "MH12CY007ExpeditionSlides.pptx",
+          "filename": "resources/agored-l2/MH12CY007ExpeditionSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "ExpeditionWorkbook",
-          "filename": "MH12CY007ExpeditionWorkbook.docx",
+          "filename": "resources/agored-l2/MH12CY007ExpeditionWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -196,22 +196,22 @@
       "files": [
         {
           "name": "LandActivityAccessible",
-          "filename": "MH32CY007LandActivityAccessible.docx",
+          "filename": "resources/agored-l2/MH32CY007LandActivityAccessible.docx",
           "type": "DOCX"
         },
         {
           "name": "LandActivityDigital",
-          "filename": "MH32CY007LandActivityDigital.html",
+          "filename": "resources/agored-l2/MH32CY007LandActivityDigital.html",
           "type": "HTML"
         },
         {
           "name": "LandActivitySlides",
-          "filename": "MH32CY007LandActivitySlides.pptx",
+          "filename": "resources/agored-l2/MH32CY007LandActivitySlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "LandActivityWorkbook",
-          "filename": "MH32CY007LandActivityWorkbook.docx",
+          "filename": "resources/agored-l2/MH32CY007LandActivityWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -224,22 +224,22 @@
       "files": [
         {
           "name": "WaterActivityAccessible",
-          "filename": "MH32CY008WaterActivityAccessible.docx",
+          "filename": "resources/agored-l2/MH32CY008WaterActivityAccessible.docx",
           "type": "DOCX"
         },
         {
           "name": "WaterActivityDigital",
-          "filename": "MH32CY008WaterActivityDigital.html",
+          "filename": "resources/agored-l2/MH32CY008WaterActivityDigital.html",
           "type": "HTML"
         },
         {
           "name": "WaterActivitySlides",
-          "filename": "MH32CY008WaterActivitySlides.pptx",
+          "filename": "resources/agored-l2/MH32CY008WaterActivitySlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "WaterActivityWorkbook",
-          "filename": "MH32CY008WaterActivityWorkbook.docx",
+          "filename": "resources/agored-l2/MH32CY008WaterActivityWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -252,17 +252,17 @@
       "files": [
         {
           "name": "HealthBenefitsDigital",
-          "filename": "HB12CY080HealthBenefitsDigital.html",
+          "filename": "resources/agored-l2/HB12CY080HealthBenefitsDigital.html",
           "type": "HTML"
         },
         {
           "name": "HealthBenefitsSlides",
-          "filename": "HB12CY080HealthBenefitsSlides.pptx",
+          "filename": "resources/agored-l2/HB12CY080HealthBenefitsSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "HealthBenefitsWorkbook",
-          "filename": "HB12CY080HealthBenefitsWorkbook.docx",
+          "filename": "resources/agored-l2/HB12CY080HealthBenefitsWorkbook.docx",
           "type": "DOCX"
         }
       ]
@@ -275,22 +275,22 @@
       "files": [
         {
           "name": "NavigationAccessible",
-          "filename": "MH12CY010NavigationAccessible.docx",
+          "filename": "resources/agored-l2/MH12CY010NavigationAccessible.docx",
           "type": "DOCX"
         },
         {
           "name": "NavigationDigital",
-          "filename": "MH12CY010NavigationDigital.html",
+          "filename": "resources/agored-l2/MH12CY010NavigationDigital.html",
           "type": "HTML"
         },
         {
           "name": "NavigationSlides",
-          "filename": "MH12CY010NavigationSlides.pptx",
+          "filename": "resources/agored-l2/MH12CY010NavigationSlides.pptx",
           "type": "PPTX"
         },
         {
           "name": "NavigationWorkbook",
-          "filename": "MH12CY010NavigationWorkbook.docx",
+          "filename": "resources/agored-l2/MH12CY010NavigationWorkbook.docx",
           "type": "DOCX"
         }
       ]
