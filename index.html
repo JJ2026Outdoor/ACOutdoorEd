@@ -701,7 +701,7 @@ body {
 
   <div class="qual-grid">
 
-    <a class="qual-card pse" href="https://jj2026outdoor.github.io/PGCE262728/#deadlines">
+    <a class="qual-card pse" href="#pgce" id="pgceLink">
       <div class="qual-card-header">
         <span class="qual-icon">🎓</span>
         <h2>PGCE PCET</h2>
@@ -898,5 +898,27 @@ function renderWeek(monday, map, today) {
 })();
 </script>
 
+<dialog id="pinBox" style="margin:auto;border:0;border-radius:14px;padding:24px;text-align:center">
+<form method="dialog" id="pinForm">
+<label for="pin">Enter PIN</label><br>
+<input id="pin" type="password" inputmode="numeric" maxlength="6" autocomplete="off" style="font-size:20px;width:180px;margin:12px 0;padding:8px;text-align:center"><br>
+<button type="button" id="pinCancel">Cancel</button> <button type="submit">Open</button>
+<div id="pinMsg" role="alert"></div>
+</form>
+</dialog>
+<script>
+(function(){
+  var box=document.getElementById("pinBox"),pin=document.getElementById("pin"),msg=document.getElementById("pinMsg");
+  document.getElementById("pgceLink").addEventListener("click",function(e){e.preventDefault();pin.value="";msg.textContent="";box.showModal();});
+  document.getElementById("pinCancel").addEventListener("click",function(){box.close();});
+  document.getElementById("pinForm").addEventListener("submit",async function(e){
+    e.preventDefault();
+    var buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(pin.value));
+    var hex=Array.from(new Uint8Array(buf),function(b){return b.toString(16).padStart(2,"0")}).join("");
+    if(hex==="ac4ac03fe3b25a5289439d025f734dc88e00a29c37304f072e63678ecae57250"){box.close();location.href="https://jj2026outdoor.github.io/PGCE262728/#deadlines";}
+    else{pin.value="";msg.textContent="Wrong PIN";}
+  });
+})();
+</script>
 </body>
 </html>
