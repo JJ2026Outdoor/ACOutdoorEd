@@ -705,7 +705,7 @@ body {
 </main>
 
 <footer class="site-footer">
-  Outdoor Education Resources &middot; <a class="footer-link" href="https://jj2026outdoor.github.io/GCSERevision/">GCSE Revision</a> &middot; <a class="footer-link" href="#pgce" id="pgceLink">PGCE</a>
+  Outdoor Education Resources &middot; <a class="footer-link" href="https://jj2026outdoor.github.io/GCSERevision/">GCSE Revision</a> &middot; <a class="footer-link" href="#pgce" id="pgceLink">PGCE</a><span id="visitCount" hidden></span>
 </footer>
 
 <script>
@@ -901,5 +901,11 @@ function renderWeek(monday, map, today) {
 </script>
 <script data-goatcounter="https://acoutdoor.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<script>
+fetch("https://acoutdoor.goatcounter.com/counter/TOTAL.json")
+  .then(function(r){if(!r.ok)throw 0;return r.json();})
+  .then(function(d){var s=document.getElementById("visitCount");s.textContent=" \u00b7 "+d.count+" visits";s.hidden=false;})
+  .catch(function(){});
+</script>
 </body>
 </html>
